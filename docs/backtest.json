@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T15:04+08:00",
+ "generated_at": "2026-12-26T01:18+08:00",
  "method": {
   "entry": "訊號日的次一交易日收盤",
   "horizons": [
@@ -11,7 +11,7 @@
   "cooldown_days": 10
  },
  "notes": [
-  "即時新增 1 筆"
+  "即時新增 0 筆"
  ],
  "has_prices": true,
  "has_bench": true,
