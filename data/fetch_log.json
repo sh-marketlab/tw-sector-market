@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-30T01:50+08:00",
-  "warrant_master_TWSE": "ok: 50456 檔權證，14010 檔對應到觀察名單",
+  "last_run": "2026-12-30T15:03+08:00",
+  "warrant_master_TWSE": "ok: 50617 檔權證，14067 檔對應到觀察名單",
   "warrant_master_TPEx": "ok: 15727 檔權證，1044 檔對應到觀察名單",
-  "warrant_trade_TWSE": "ok: 交易日 ['2026-12-28']，11894 筆對應",
+  "warrant_trade_TWSE": "ok: 交易日 ['2026-12-29']，11957 筆對應",
   "warrant_trade_TPEx": "ok: 交易日 ['2026-12-29']，920 筆對應",
-  "insti": "新增 1 天：2026-12-29+58",
+  "insti": "新增 1 天：2026-12-30+8",
   "tdcc": "error: GET failed: https://smart.tdcc.com.tw/opendata/getOD.ashx?id=1-5 (HTTPSConnectionPool(host='smart.tdcc.com.tw', port=443): Max retries exceeded with url: /opendata/getOD.ashx?id=1-5 (Caused by NewConnectionError(\"HTTPSConnection(host='smart.tdcc.com.tw', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")))",
   "insti_errors": []
 }
